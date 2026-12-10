@@ -1,9 +1,9 @@
 {
   "product": "florist-business-manager",
-  "version": "0.22.4",
-  "date": "2026-12-09",
+  "version": "0.22.5",
+  "date": "2026-12-10",
   "notes": {
-    "en": "First release."
+    "en": "Automatic email now also works when App Check protects sign-in. If you use Automatic email, copy the email script again and deploy a new version."
   },
   "url": "https://www.etsy.com/shop/xgreycustom",
   "rulesChanged": false,
