@@ -1,11 +1,11 @@
 {
   "product": "handmade-business-profit-manager",
-  "version": "0.25.3",
-  "date": "2026-12-11",
+  "version": "0.26.0",
+  "date": "2026-12-12",
   "notes": {
-    "en": "First build."
+    "en": "Email-locked owner setup: only the email written into your security rules can become the app's owner. The email connection refuses outside requests before doing any work. Publish the new security rules; if your app is already set up, firestore.rules as shipped is fine."
   },
   "url": "https://www.etsy.com/shop/xgreycustom",
-  "rulesChanged": false,
+  "rulesChanged": true,
   "important": false
 }
