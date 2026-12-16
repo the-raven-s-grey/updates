@@ -1,9 +1,9 @@
 {
   "product": "home-bakery-business-manager",
-  "version": "0.18.1",
-  "date": "2026-12-10",
+  "version": "0.18.2",
+  "date": "2026-12-16",
   "notes": {
-    "en": "Automatic email now works with App Check Enforced for Authentication. If you use automatic email, copy the new email connection script (Settings › Messaging › Check Connection)."
+    "en": "Message templates now fill in the right order, amounts and your full address; a missing value blocks sending instead of leaving a gap."
   },
   "url": "https://www.etsy.com/shop/xgreycustom",
   "rulesChanged": false,
