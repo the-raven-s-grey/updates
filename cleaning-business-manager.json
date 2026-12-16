@@ -1,0 +1,11 @@
+{
+  "product": "cleaning-business-manager",
+  "version": "0.23.6",
+  "date": "2026-12-16",
+  "notes": {
+    "en": "Cleaning Business Manager 0.23.6, first release: clients and properties, quotes, jobs and recurring plans, dispatch, Clean Mode, quality, supplies, invoices, profit, reports, messages (optional automatic email) and backups."
+  },
+  "url": "https://www.etsy.com/shop/xgreycustom",
+  "rulesChanged": true,
+  "important": false
+}
