@@ -1,0 +1,11 @@
+{
+  "product": "colonyhq",
+  "version": "1.1.0",
+  "date": "2026-12-17",
+  "notes": {
+    "en": "ColonyHQ 1.1.0: optional App Check, optional two-step sign-in, automatic email with templates (sale receipts and customer messages), a per-member email permission, new-version notices, and security fixes. Publish the updated Firestore Rules from Settings after updating."
+  },
+  "url": "https://www.etsy.com/shop/xgreycustom",
+  "rulesChanged": true,
+  "important": true
+}
