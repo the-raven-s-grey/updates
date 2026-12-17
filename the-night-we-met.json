@@ -1,11 +1,11 @@
 {
   "product": "the-night-we-met",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "date": "2026-12-17",
   "notes": {
-    "en": "The guest of honor’s introduction opens the memory book; the invitation drops the question step until its game ships; Home and People count replies alike; the top menu fits wide laptop screens; spreadsheet export fixes."
+    "en": "Friendship Map in the memory book, a guided tour, the people you invite see their pages in the book, optional full-size photos. Publish the new security rules first."
   },
   "url": "https://www.etsy.com/shop/xgreycustom",
-  "rulesChanged": false,
+  "rulesChanged": true,
   "important": false
 }
