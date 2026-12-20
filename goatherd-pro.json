@@ -1,0 +1,11 @@
+{
+  "product": "goatherd-pro",
+  "version": "1.0.0",
+  "date": "2026-12-19",
+  "notes": {
+    "en": "GoatHerd Pro 1.0.0: first versioned release with new-version notices, reCAPTCHA Enterprise App Check, and security hardening."
+  },
+  "url": "https://www.etsy.com/shop/xgreycustom",
+  "rulesChanged": false,
+  "important": false
+}
