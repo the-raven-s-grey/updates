@@ -1,11 +1,11 @@
 {
   "product": "goatherd-pro",
-  "version": "1.1.0",
-  "date": "2026-12-20",
+  "version": "1.2.0",
+  "date": "2026-12-21",
   "notes": {
-    "en": "GoatHerd Pro 1.1.0: optional two-step sign-in with an authenticator app (Farm Settings > Two-Step Sign-In), and the Firebase SDK is now served from your own site. No Firestore Rules change."
+    "en": "GoatHerd Pro 1.2.0: email buyers from any sale (receipt, deposit, balance and pickup reminders) through your email app or automatically from your Gmail, with editable templates and an email history per sale. This update changes the Firestore Rules: after updating, open Farm Settings > Email to Buyers and publish the updated Rules."
   },
   "url": "https://www.etsy.com/shop/xgreycustom",
-  "rulesChanged": false,
+  "rulesChanged": true,
   "important": false
 }
