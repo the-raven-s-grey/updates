@@ -1,9 +1,9 @@
 {
   "product": "goatherd-pro",
-  "version": "1.0.0",
-  "date": "2026-12-19",
+  "version": "1.1.0",
+  "date": "2026-12-20",
   "notes": {
-    "en": "GoatHerd Pro 1.0.0: first versioned release with new-version notices, reCAPTCHA Enterprise App Check, and security hardening."
+    "en": "GoatHerd Pro 1.1.0: optional two-step sign-in with an authenticator app (Farm Settings > Two-Step Sign-In), and the Firebase SDK is now served from your own site. No Firestore Rules change."
   },
   "url": "https://www.etsy.com/shop/xgreycustom",
   "rulesChanged": false,
