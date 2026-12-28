@@ -1,9 +1,9 @@
 {
   "product": "vetdental-pro",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "date": "2026-12-28",
   "notes": {
-    "en": "VetDental Pro 1.2: staff accounts with roles, optional two-step sign-in, installable offline app, stricter security, and a fix for saving records. Publish the updated Firestore Rules after updating."
+    "en": "VetDental Pro 1.3: email estimates, discharge instructions, client education and reminders to clients (automatic or as a draft, editable templates); new cases reuse the patient on file; phone-friendly tooth chart; draft estimate saved with each case; dates and names now show correctly. Publish the updated Firestore Rules and deploy the new email connection script (version 5) after updating."
   },
   "url": "https://www.etsy.com/shop/xgreycustom",
   "rulesChanged": true,
