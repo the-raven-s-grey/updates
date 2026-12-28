@@ -1,0 +1,11 @@
+{
+  "product": "vetdental-pro",
+  "version": "1.2.0",
+  "date": "2026-12-28",
+  "notes": {
+    "en": "VetDental Pro 1.2: staff accounts with roles, optional two-step sign-in, installable offline app, stricter security, and a fix for saving records. Publish the updated Firestore Rules after updating."
+  },
+  "url": "https://www.etsy.com/shop/xgreycustom",
+  "rulesChanged": true,
+  "important": true
+}
