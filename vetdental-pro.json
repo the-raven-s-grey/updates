@@ -3,7 +3,7 @@
   "version": "1.3.0",
   "date": "2026-12-28",
   "notes": {
-    "en": "VetDental Pro 1.3: email estimates, discharge instructions, client education and reminders to clients (automatic or as a draft, editable templates); new cases reuse the patient on file; phone-friendly tooth chart; draft estimate saved with each case; dates and names now show correctly. Publish the updated Firestore Rules and deploy the new email connection script (version 5) after updating."
+    "en": "VetDental Pro 1.3: email estimates, discharge, education and reminders to clients; new cases reuse the patient on file; phone-friendly tooth chart; draft estimate with each case; fixes for names and dates. After updating, publish the new Firestore Rules and deploy email script version 5."
   },
   "url": "https://www.etsy.com/shop/xgreycustom",
   "rulesChanged": true,
