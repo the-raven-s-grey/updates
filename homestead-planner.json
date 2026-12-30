@@ -1,9 +1,9 @@
 {
   "product": "homestead-planner",
-  "version": "1.4.1",
+  "version": "1.4.3",
   "date": "2026-12-30",
   "notes": {
-    "en": "Homestead Livestock Planner 1.4.1: fixes from real farm use (dates a day off in US time zones, egg profit, editing births, eggs, milk and batches), a safer sign-in page, stricter security and fonts that work offline. Publish the updated Firestore rules after updating."
+    "en": "Homestead Livestock Planner 1.4.3: fixes from real farm use (dates a day off in US time zones, egg profit, editing births, eggs, milk and batches), a safer sign-in page, stricter security, offline fonts and new setup guides. Publish the updated Firestore rules after updating."
   },
   "url": "https://www.etsy.com/shop/xgreycustom",
   "rulesChanged": true,
