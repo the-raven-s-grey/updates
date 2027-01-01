@@ -1,9 +1,9 @@
 {
   "product": "equifeed-feed-planner",
-  "version": "2.0.3",
+  "version": "2.0.5",
   "date": "2027-01-01",
   "notes": {
-    "en": "EquiFeed 2.0.3: on phones the Feed Costs and Consumption charts show whole dates again, and the greeting stays on one line. No rules change from 2.0.0."
+    "en": "EquiFeed 2.0.5: cost by feed item now uses the price recorded when the horse was fed, so a deleted feed item no longer shows $0.00; a deleted horse's records read \"Removed horse\". No rules change from 2.0.0."
   },
   "url": "https://www.etsy.com/shop/xgreycustom",
   "rulesChanged": false,
