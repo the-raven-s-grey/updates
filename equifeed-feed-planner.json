@@ -1,9 +1,9 @@
 {
   "product": "equifeed-feed-planner",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "date": "2027-01-01",
   "notes": {
-    "en": "EquiFeed 2.0.1: the left menu can show section names (press the new button under More), and the Sign out button no longer runs off short windows. No rules change from 2.0.0."
+    "en": "EquiFeed 2.0.2: fixes from a full walkthrough - no false \"missed\" feedings for a plan saved mid-day, dialogs no longer slide sideways, clearer schedule on tablets, opening stock and order numbers in the stock ledger, and many small fixes. No rules change from 2.0.0."
   },
   "url": "https://www.etsy.com/shop/xgreycustom",
   "rulesChanged": false,
