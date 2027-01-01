@@ -1,11 +1,11 @@
 {
   "product": "equifeed-feed-planner",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "date": "2027-01-01",
   "notes": {
-    "en": "EquiFeed 2.0.0 security release: email-locked owner setup, Firebase two-step sign-in, App Check with reCAPTCHA Enterprise, stricter rules, staff can complete tracked feedings, works offline. Publish the new Firestore Rules first (Settings > Stable > Security rules shows how)."
+    "en": "EquiFeed 2.0.1: the left menu can show section names (press the new button under More), and the Sign out button no longer runs off short windows. No rules change from 2.0.0."
   },
   "url": "https://www.etsy.com/shop/xgreycustom",
-  "rulesChanged": true,
-  "important": true
+  "rulesChanged": false,
+  "important": false
 }
